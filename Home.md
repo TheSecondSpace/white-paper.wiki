@@ -3,7 +3,7 @@
 
 
 
-二、项目玩法
+[二、项目玩法](https://github.com/TheSecondSpace/white-paper/wiki)
 
 
 
