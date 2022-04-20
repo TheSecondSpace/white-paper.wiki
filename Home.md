@@ -7,7 +7,7 @@
 
 
 
-三、代币
+[三、项目代币](https://github.com/TheSecondSpace/white-paper/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%A3%E5%B8%81)
 
 
 
