@@ -1,7 +1,16 @@
                                             ```````******The Second Space******```````
-英文版： 
-[The-development-plan](https://github.com/TheSecondSpace/white-paper/wiki/The-development-plan)
 
+(The first edition)
+
+ENGLISH： 
+
+[1. Project-introduction](https://github.com/TheSecondSpace/white-paper/wiki/Project-introduction)
+
+[2. Project-play](https://github.com/TheSecondSpace/white-paper/wiki/Project-play )
+
+[3. TOKEN](https://github.com/TheSecondSpace/white-paper/wiki/TOKEN )
+
+[4. The-development-plan ](https://github.com/TheSecondSpace/white-paper/wiki/The-development-plan )
 
 
 
